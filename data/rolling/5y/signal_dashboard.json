@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T07:00:03.411Z",
+  "generatedAt": "2026-12-03T22:07:49.780Z",
   "inputContext": {
-    "activeSession": "EVENING",
+    "activeSession": "DAY",
     "sessions": {
       "DAY": {
-        "tradeDate": "2026-11-24",
-        "automatic": false
+        "tradeDate": "2026-12-04",
+        "automatic": true
       },
       "EVENING": {
-        "tradeDate": "2026-11-25",
-        "automatic": true
+        "tradeDate": null,
+        "automatic": false
       }
     }
   },
   "analysis": {
     "kind": "CONDITION",
-    "requestedStartDate": "2021-11-21",
-    "requestedEndDate": "2026-11-20",
-    "actualStartDate": "2021-11-22",
-    "actualEndDate": "2026-11-20"
+    "requestedStartDate": "2021-12-04",
+    "requestedEndDate": "2026-12-03",
+    "actualStartDate": "2021-12-06",
+    "actualEndDate": "2026-12-03"
   },
   "signals": [
     {
@@ -28,14 +28,14 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-C0879",
+        "ruleId": "KDK-C0003",
         "directionRank": 1,
-        "conditionText": "bar1BodyRatio <= 0.250000 AND bar1UpperWickRatio >= 0.500000",
+        "conditionText": "bar1BodyRatio <= 0.250000",
         "metrics": {
-          "profitFactor": 1.4610389610389611,
-          "winRate": 0.5527950310559007,
-          "averagePnL": 50.714285714285715,
-          "tradeCount": 161
+          "profitFactor": 1.3099860423804086,
+          "winRate": 0.5317220543806647,
+          "averagePnL": 36.903323262839876,
+          "tradeCount": 331
         },
         "entry": {
           "judgmentTime": "08:50（1本目確定後）",
@@ -103,79 +103,17 @@
               "source": "INPUT",
               "sourceDateTime": null,
               "batchGeneratedAt": null
-            },
-            {
-              "feature": "bar1UpperWickRatio",
-              "operator": ">=",
-              "threshold": 0.5,
-              "description": "ザラ場1本目の上ヒゲを値幅で割った比率",
-              "unit": "%",
-              "availability": "AFTER_10M_1_BAR",
-              "formula": "(H1 - max(O1, C1)) / (H1 - L1)",
-              "calculator": {
-                "kind": "UPPER_WICK_RATIO",
-                "inputs": [
-                  {
-                    "id": "open",
-                    "label": "1本目始値",
-                    "timeframe": "DAY_10M",
-                    "targetBar": "1",
-                    "priceType": "OPEN",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  },
-                  {
-                    "id": "high",
-                    "label": "1本目高値",
-                    "timeframe": "DAY_10M",
-                    "targetBar": "1",
-                    "priceType": "HIGH",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  },
-                  {
-                    "id": "low",
-                    "label": "1本目安値",
-                    "timeframe": "DAY_10M",
-                    "targetBar": "1",
-                    "priceType": "LOW",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  },
-                  {
-                    "id": "close",
-                    "label": "1本目終値",
-                    "timeframe": "DAY_10M",
-                    "targetBar": "1",
-                    "priceType": "CLOSE",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  }
-                ]
-              },
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null
             }
           ]
         },
         "exit": {
-          "scenarioName": "atr_tp2_sl0_5",
-          "strategy": "ATR",
-          "description": "ATR14は、前日までの直近14営業日における1日ごとの値動き幅の平均です。",
-          "takeProfit": 0,
-          "stopLoss": 0,
-          "takeProfitAtrMultiplier": 2,
-          "stopLossAtrMultiplier": 0.5,
+          "scenarioName": "tp500_sl150",
+          "strategy": "FIXED_TP_SL",
+          "description": null,
+          "takeProfit": 500,
+          "stopLoss": 150,
+          "takeProfitAtrMultiplier": null,
+          "stopLossAtrMultiplier": null,
           "recentLookbackBars": null,
           "inputs": [
             {
@@ -189,18 +127,6 @@
               "sourceDateTime": null,
               "batchGeneratedAt": null,
               "calculator": null
-            },
-            {
-              "id": "atr14",
-              "label": "平均的な値動き幅（ATR14）",
-              "timeframe": "PREVIOUS_DAILY",
-              "targetBar": "14",
-              "priceType": "ATR14",
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null,
-              "calculator": null
             }
           ]
         },
@@ -208,44 +134,44 @@
           {
             "year": "2021",
             "status": "PASS",
-            "tradeCount": 4,
-            "profitFactor": 2.75,
-            "averagePnL": 105
+            "tradeCount": 6,
+            "profitFactor": 3.9166666666666665,
+            "averagePnL": 116.66666666666667
           },
           {
             "year": "2022",
-            "status": "FAIL",
-            "tradeCount": 33,
-            "profitFactor": 0.9484066767830045,
-            "averagePnL": -5.151515151515151
+            "status": "PASS",
+            "tradeCount": 63,
+            "profitFactor": 1.0976909413854352,
+            "averagePnL": 8.73015873015873
           },
           {
             "year": "2023",
             "status": "PASS",
-            "tradeCount": 34,
-            "profitFactor": 1.5962264150943397,
-            "averagePnL": 46.470588235294116
+            "tradeCount": 62,
+            "profitFactor": 1.5997757847533631,
+            "averagePnL": 43.145161290322584
           },
           {
             "year": "2024",
             "status": "PASS",
-            "tradeCount": 26,
-            "profitFactor": 1.5119047619047619,
-            "averagePnL": 49.61538461538461
+            "tradeCount": 62,
+            "profitFactor": 1.3792581377744133,
+            "averagePnL": 40.403225806451616
           },
           {
             "year": "2025",
             "status": "PASS",
-            "tradeCount": 41,
-            "profitFactor": 1.7729918509895226,
-            "averagePnL": 80.97560975609755
+            "tradeCount": 82,
+            "profitFactor": 1.1657754010695187,
+            "averagePnL": 20.79268292682927
           },
           {
             "year": "2026",
             "status": "PASS",
-            "tradeCount": 23,
-            "profitFactor": 1.3662420382165605,
-            "averagePnL": 75
+            "tradeCount": 56,
+            "profitFactor": 1.33483791546984,
+            "averagePnL": 72.85714285714286
           }
         ]
       }
@@ -256,14 +182,14 @@
       "direction": "SHORT",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-C0924",
+        "ruleId": "KDK-C0292",
         "directionRank": 1,
-        "conditionText": "bar1BodyRatio >= 0.692308 AND bar1LowerWickRatio <= 0.083333",
+        "conditionText": "bar1BodyRatio >= 0.692308 AND bar1LowerWickRatio <= 0.088095",
         "metrics": {
-          "profitFactor": 1.3994062571363326,
-          "winRate": 0.5108695652173914,
-          "averagePnL": 47.52717391304348,
-          "tradeCount": 184
+          "profitFactor": 1.4490423267912036,
+          "winRate": 0.5164835164835165,
+          "averagePnL": 52.17032967032967,
+          "tradeCount": 182
         },
         "entry": {
           "judgmentTime": "08:50（1本目確定後）",
@@ -335,7 +261,7 @@
             {
               "feature": "bar1LowerWickRatio",
               "operator": "<=",
-              "threshold": 0.08333333333333333,
+              "threshold": 0.0880952380952381,
               "description": "ザラ場1本目の下ヒゲを値幅で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_1_BAR",
@@ -410,24 +336,24 @@
               "id": "prevHigh",
               "label": "前日高値",
               "timeframe": "PREVIOUS_DAY",
-              "targetBar": "PREVIOUS",
+              "targetBar": "2026-12-03",
               "priceType": "HIGH",
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null,
+              "value": 61795,
+              "source": "AUTO",
+              "sourceDateTime": "2026-12-03",
+              "batchGeneratedAt": "2026-12-03T22:07:49.780Z",
               "calculator": null
             },
             {
               "id": "prevLow",
               "label": "前日安値",
               "timeframe": "PREVIOUS_DAY",
-              "targetBar": "PREVIOUS",
+              "targetBar": "2026-12-03",
               "priceType": "LOW",
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null,
+              "value": 60585,
+              "source": "AUTO",
+              "sourceDateTime": "2026-12-03",
+              "batchGeneratedAt": "2026-12-03T22:07:49.780Z",
               "calculator": null
             }
           ]
@@ -435,10 +361,10 @@
         "yearlyValidation": [
           {
             "year": "2021",
-            "status": "FAIL",
-            "tradeCount": 7,
-            "profitFactor": 0.5878787878787879,
-            "averagePnL": -48.57142857142857
+            "status": "PASS",
+            "tradeCount": 5,
+            "profitFactor": 6.466666666666667,
+            "averagePnL": 82
           },
           {
             "year": "2022",
@@ -498,14 +424,14 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-E0399",
+        "ruleId": "KDK-E0525",
         "directionRank": 1,
-        "conditionText": "eveningInit3Pct >= 0.001012 AND eveningInit5Pct >= 0.002216",
+        "conditionText": "eveningInit5Pct <= -0.001431 AND eveningInit5RangePct >= 0.004765",
         "metrics": {
-          "profitFactor": 1.5435356200527703,
-          "winRate": 0.5961538461538461,
-          "averagePnL": 79.23076923076923,
-          "tradeCount": 156
+          "profitFactor": 1.3756693082030413,
+          "winRate": 0.5251798561151079,
+          "averagePnL": 63.093525179856115,
+          "tradeCount": 139
         },
         "entry": {
           "judgmentTime": "夕場5本目確定後",
@@ -513,49 +439,9 @@
           "entryPriceDescription": "夕場6本目始値",
           "conditions": [
             {
-              "feature": "eveningInit3Pct",
-              "operator": ">=",
-              "threshold": 0.001011514051058323,
-              "description": "夕場開始から3本目までの価格変化率",
-              "unit": "%",
-              "availability": "AFTER_10M_3_BARS",
-              "formula": "(EC3 - EO1) / EO1",
-              "calculator": {
-                "kind": "PCT_CHANGE",
-                "inputs": [
-                  {
-                    "id": "close",
-                    "label": "3本目終値",
-                    "timeframe": "EVENING_10M",
-                    "targetBar": "3",
-                    "priceType": "CLOSE",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  },
-                  {
-                    "id": "open",
-                    "label": "1本目始値",
-                    "timeframe": "EVENING_10M",
-                    "targetBar": "1",
-                    "priceType": "OPEN",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  }
-                ]
-              },
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null
-            },
-            {
               "feature": "eveningInit5Pct",
-              "operator": ">=",
-              "threshold": 0.0022164214881658316,
+              "operator": "<=",
+              "threshold": -0.0014313830738951511,
               "description": "夕場開始から5本目までの価格変化率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -591,75 +477,676 @@
               "source": "INPUT",
               "sourceDateTime": null,
               "batchGeneratedAt": null
+            },
+            {
+              "feature": "eveningInit5RangePct",
+              "operator": ">=",
+              "threshold": 0.004764785962789291,
+              "description": "夕場開始から5本目までの値幅を始値で割った比率",
+              "unit": "%",
+              "availability": "AFTER_10M_5_BARS",
+              "formula": "(EH1-5 - EL1-5) / EO1",
+              "calculator": {
+                "kind": "RANGE_PCT",
+                "inputs": [
+                  {
+                    "id": "high",
+                    "label": "1～5本目の最高値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1-5",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low",
+                    "label": "1～5本目の最安値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1-5",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "open",
+                    "label": "1本目始値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1",
+                    "priceType": "OPEN",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              },
+              "value": null,
+              "source": "INPUT",
+              "sourceDateTime": null,
+              "batchGeneratedAt": null
             }
           ]
         },
         "exit": {
-          "scenarioName": "tp400_sl100",
-          "strategy": "FIXED_TP_SL",
-          "description": null,
-          "takeProfit": 400,
-          "stopLoss": 100,
+          "scenarioName": "recent_high_low_24",
+          "strategy": "RECENT_HIGH_LOW",
+          "description": "Entry前の指定本数から最高値と最安値を使用します。",
+          "takeProfit": 0,
+          "stopLoss": 0,
           "takeProfitAtrMultiplier": null,
           "stopLossAtrMultiplier": null,
-          "recentLookbackBars": null,
+          "recentLookbackBars": 24,
           "inputs": [
             {
-              "id": "entryPrice",
-              "label": "Entry価格（夕場6本目始値）",
-              "timeframe": "EVENING_10M",
-              "targetBar": "6",
-              "priceType": "OPEN",
+              "id": "recentHigh",
+              "label": "Entry前24本の最高値",
+              "timeframe": "10M",
+              "targetBar": "PRE_ENTRY_24",
+              "priceType": "HIGH",
               "value": null,
               "source": "INPUT",
               "sourceDateTime": null,
               "batchGeneratedAt": null,
-              "calculator": null
+              "calculator": {
+                "kind": "MAX",
+                "formula": "Entry前24本の高値の最大値",
+                "inputs": [
+                  {
+                    "id": "high1",
+                    "label": "Entry前24本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_24",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high2",
+                    "label": "Entry前23本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_23",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high3",
+                    "label": "Entry前22本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_22",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high4",
+                    "label": "Entry前21本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_21",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high5",
+                    "label": "Entry前20本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_20",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high6",
+                    "label": "Entry前19本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_19",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high7",
+                    "label": "Entry前18本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_18",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high8",
+                    "label": "Entry前17本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_17",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high9",
+                    "label": "Entry前16本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_16",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high10",
+                    "label": "Entry前15本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_15",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high11",
+                    "label": "Entry前14本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_14",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high12",
+                    "label": "Entry前13本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_13",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high13",
+                    "label": "Entry前12本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_12",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high14",
+                    "label": "Entry前11本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_11",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high15",
+                    "label": "Entry前10本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_10",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high16",
+                    "label": "Entry前9本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_9",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high17",
+                    "label": "Entry前8本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_8",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high18",
+                    "label": "Entry前7本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_7",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high19",
+                    "label": "Entry前6本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_6",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high20",
+                    "label": "Entry前5本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_5",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high21",
+                    "label": "Entry前4本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_4",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high22",
+                    "label": "Entry前3本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_3",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high23",
+                    "label": "Entry前2本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_2",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high24",
+                    "label": "Entry前1本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_1",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "recentLow",
+              "label": "Entry前24本の最安値",
+              "timeframe": "10M",
+              "targetBar": "PRE_ENTRY_24",
+              "priceType": "LOW",
+              "value": null,
+              "source": "INPUT",
+              "sourceDateTime": null,
+              "batchGeneratedAt": null,
+              "calculator": {
+                "kind": "MIN",
+                "formula": "Entry前24本の安値の最小値",
+                "inputs": [
+                  {
+                    "id": "low1",
+                    "label": "Entry前24本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_24",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low2",
+                    "label": "Entry前23本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_23",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low3",
+                    "label": "Entry前22本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_22",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low4",
+                    "label": "Entry前21本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_21",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low5",
+                    "label": "Entry前20本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_20",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low6",
+                    "label": "Entry前19本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_19",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low7",
+                    "label": "Entry前18本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_18",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low8",
+                    "label": "Entry前17本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_17",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low9",
+                    "label": "Entry前16本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_16",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low10",
+                    "label": "Entry前15本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_15",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low11",
+                    "label": "Entry前14本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_14",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low12",
+                    "label": "Entry前13本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_13",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low13",
+                    "label": "Entry前12本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_12",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low14",
+                    "label": "Entry前11本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_11",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low15",
+                    "label": "Entry前10本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_10",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low16",
+                    "label": "Entry前9本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_9",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low17",
+                    "label": "Entry前8本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_8",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low18",
+                    "label": "Entry前7本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_7",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low19",
+                    "label": "Entry前6本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_6",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low20",
+                    "label": "Entry前5本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_5",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low21",
+                    "label": "Entry前4本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_4",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low22",
+                    "label": "Entry前3本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_3",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low23",
+                    "label": "Entry前2本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_2",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low24",
+                    "label": "Entry前1本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_1",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              }
             }
           ]
         },
         "yearlyValidation": [
           {
             "year": "2021",
-            "status": "PASS",
-            "tradeCount": 3,
-            "profitFactor": 1.5522388059701493,
-            "averagePnL": 61.666666666666664
+            "status": "NO_TRADE",
+            "tradeCount": 0,
+            "profitFactor": null,
+            "averagePnL": null
           },
           {
             "year": "2022",
             "status": "PASS",
-            "tradeCount": 22,
-            "profitFactor": 1.1512820512820512,
-            "averagePnL": 13.409090909090908
+            "tradeCount": 26,
+            "profitFactor": 1.1072164948453609,
+            "averagePnL": 10
           },
           {
             "year": "2023",
-            "status": "FAIL",
-            "tradeCount": 19,
-            "profitFactor": 0.8452722063037249,
-            "averagePnL": -14.210526315789474
+            "status": "PASS",
+            "tradeCount": 12,
+            "profitFactor": 2.3846153846153846,
+            "averagePnL": 90
           },
           {
             "year": "2024",
-            "status": "PASS",
-            "tradeCount": 35,
-            "profitFactor": 1.1541850220264318,
-            "averagePnL": 15
+            "status": "FAIL",
+            "tradeCount": 26,
+            "profitFactor": 0.9610849056603774,
+            "averagePnL": -6.346153846153846
           },
           {
             "year": "2025",
-            "status": "PASS",
-            "tradeCount": 34,
-            "profitFactor": 1.4424581005586592,
-            "averagePnL": 58.23529411764706
+            "status": "FAIL",
+            "tradeCount": 24,
+            "profitFactor": 0.8528174936921783,
+            "averagePnL": -36.458333333333336
           },
           {
             "year": "2026",
             "status": "PASS",
-            "tradeCount": 43,
-            "profitFactor": 1.8905817174515236,
-            "averagePnL": 224.30232558139534
+            "tradeCount": 51,
+            "profitFactor": 1.850828729281768,
+            "averagePnL": 166.07843137254903
           }
         ]
       }
@@ -670,13 +1157,13 @@
       "direction": "SHORT",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-X0020",
+        "ruleId": "KDK-X0026",
         "directionRank": 1,
-        "conditionText": "init5RangePct >= 0.010710 AND init3RangePct >= 0.006526",
+        "conditionText": "init5RangePct >= 0.010649 AND init3RangePct >= 0.006543",
         "metrics": {
-          "profitFactor": 1.5483653975514597,
-          "winRate": 0.5121951219512195,
-          "averagePnL": 124.26829268292683,
+          "profitFactor": 1.5067079463364292,
+          "winRate": 0.5,
+          "averagePnL": 119.7560975609756,
           "tradeCount": 164
         },
         "entry": {
@@ -687,7 +1174,7 @@
             {
               "feature": "init5RangePct",
               "operator": ">=",
-              "threshold": 0.010709778072982597,
+              "threshold": 0.010649128249191986,
               "description": "ザラ場開始から5本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -738,7 +1225,7 @@
             {
               "feature": "init3RangePct",
               "operator": ">=",
-              "threshold": 0.006525811396887104,
+              "threshold": 0.006543279117592073,
               "description": "ザラ場開始から3本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_3_BARS",
@@ -816,180 +1303,21 @@
               "timeframe": "PREVIOUS_DAILY",
               "targetBar": "14",
               "priceType": "ATR14",
-              "value": 2411.4285714285716,
-              "source": "AUTO",
-              "sourceDateTime": "2026-11-20",
-              "batchGeneratedAt": "2026-11-24T07:00:03.411Z",
-              "calculator": {
-                "kind": "AVERAGE",
-                "formula": "直近14営業日の値動き幅合計 / 14",
-                "inputs": [
-                  {
-                    "id": "tr1",
-                    "label": "2026-11-03 True Range（高値 63900 / 安値 62245 / 前日終値 63260 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-03",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1655,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-03",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr2",
-                    "label": "2026-11-04 True Range（高値 63555 / 安値 60135 / 前日終値 62260 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-04",
-                    "priceType": "TRUE_RANGE",
-                    "value": 3420,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-04",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr3",
-                    "label": "2026-11-05 True Range（高値 63580 / 安値 60900 / 前日終値 62450 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-05",
-                    "priceType": "TRUE_RANGE",
-                    "value": 2680,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-05",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr4",
-                    "label": "2026-11-06 True Range（高値 61510 / 安値 56505 / 前日終値 60925 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-06",
-                    "priceType": "TRUE_RANGE",
-                    "value": 5005,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-06",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr5",
-                    "label": "2026-11-09 True Range（高値 59540 / 安値 57450 / 前日終値 57410 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-09",
-                    "priceType": "TRUE_RANGE",
-                    "value": 2130,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-09",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr6",
-                    "label": "2026-11-10 True Range（高値 61065 / 安値 58410 / 前日終値 58970 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-10",
-                    "priceType": "TRUE_RANGE",
-                    "value": 2655,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-10",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr7",
-                    "label": "2026-11-11 True Range（高値 61480 / 安値 59645 / 前日終値 60390 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-11",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1835,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-11",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr8",
-                    "label": "2026-11-12 True Range（高値 62355 / 安値 60695 / 前日終値 61430 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-12",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1660,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-12",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr9",
-                    "label": "2026-11-13 True Range（高値 62005 / 安値 60480 / 前日終値 60695 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-13",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1525,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-13",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr10",
-                    "label": "2026-11-16 True Range（高値 61885 / 安値 59710 / 前日終値 61145 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-16",
-                    "priceType": "TRUE_RANGE",
-                    "value": 2175,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-16",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr11",
-                    "label": "2026-11-17 True Range（高値 60235 / 安値 58770 / 前日終値 59755 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-17",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1465,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-17",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr12",
-                    "label": "2026-11-18 True Range（高値 60280 / 安値 58020 / 前日終値 58900 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-18",
-                    "priceType": "TRUE_RANGE",
-                    "value": 2260,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-18",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr13",
-                    "label": "2026-11-19 True Range（高値 59735 / 安値 58280 / 前日終値 59250 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-19",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1455,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-19",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  },
-                  {
-                    "id": "tr14",
-                    "label": "2026-11-20 True Range（高値 60260 / 安値 56420 / 前日終値 59735 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-20",
-                    "priceType": "TRUE_RANGE",
-                    "value": 3840,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-20",
-                    "batchGeneratedAt": "2026-11-24T07:00:03.411Z"
-                  }
-                ]
-              }
+              "value": null,
+              "source": "INPUT",
+              "sourceDateTime": null,
+              "batchGeneratedAt": null,
+              "calculator": null
             }
           ]
         },
         "yearlyValidation": [
           {
             "year": "2021",
-            "status": "PASS",
-            "tradeCount": 5,
-            "profitFactor": 6.181818181818182,
-            "averagePnL": 228
+            "status": "NO_TRADE",
+            "tradeCount": 0,
+            "profitFactor": null,
+            "averagePnL": null
           },
           {
             "year": "2022",
@@ -1015,16 +1343,16 @@
           {
             "year": "2025",
             "status": "PASS",
-            "tradeCount": 28,
-            "profitFactor": 1.0726468730259002,
-            "averagePnL": 20.535714285714285
+            "tradeCount": 29,
+            "profitFactor": 1.044280442804428,
+            "averagePnL": 12.413793103448276
           },
           {
             "year": "2026",
             "status": "PASS",
-            "tradeCount": 94,
-            "profitFactor": 1.8763611615245008,
-            "averagePnL": 205.4787234042553
+            "tradeCount": 98,
+            "profitFactor": 1.843062605752961,
+            "averagePnL": 203.3673469387755
           }
         ]
       }
@@ -1035,14 +1363,14 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-E0399",
+        "ruleId": "KDK-E0525",
         "directionRank": 1,
-        "conditionText": "eveningInit3Pct >= 0.001012 AND eveningInit5Pct >= 0.002216",
+        "conditionText": "eveningInit5Pct <= -0.001431 AND eveningInit5RangePct >= 0.004765",
         "metrics": {
-          "profitFactor": 1.5435356200527703,
-          "winRate": 0.5961538461538461,
-          "averagePnL": 79.23076923076923,
-          "tradeCount": 156
+          "profitFactor": 1.3756693082030413,
+          "winRate": 0.5251798561151079,
+          "averagePnL": 63.093525179856115,
+          "tradeCount": 139
         },
         "entry": {
           "judgmentTime": "夕場5本目確定後",
@@ -1050,49 +1378,9 @@
           "entryPriceDescription": "夕場6本目始値",
           "conditions": [
             {
-              "feature": "eveningInit3Pct",
-              "operator": ">=",
-              "threshold": 0.001011514051058323,
-              "description": "夕場開始から3本目までの価格変化率",
-              "unit": "%",
-              "availability": "AFTER_10M_3_BARS",
-              "formula": "(EC3 - EO1) / EO1",
-              "calculator": {
-                "kind": "PCT_CHANGE",
-                "inputs": [
-                  {
-                    "id": "close",
-                    "label": "3本目終値",
-                    "timeframe": "EVENING_10M",
-                    "targetBar": "3",
-                    "priceType": "CLOSE",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  },
-                  {
-                    "id": "open",
-                    "label": "1本目始値",
-                    "timeframe": "EVENING_10M",
-                    "targetBar": "1",
-                    "priceType": "OPEN",
-                    "value": null,
-                    "source": "INPUT",
-                    "sourceDateTime": null,
-                    "batchGeneratedAt": null
-                  }
-                ]
-              },
-              "value": null,
-              "source": "INPUT",
-              "sourceDateTime": null,
-              "batchGeneratedAt": null
-            },
-            {
               "feature": "eveningInit5Pct",
-              "operator": ">=",
-              "threshold": 0.0022164214881658316,
+              "operator": "<=",
+              "threshold": -0.0014313830738951511,
               "description": "夕場開始から5本目までの価格変化率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -1128,94 +1416,746 @@
               "source": "INPUT",
               "sourceDateTime": null,
               "batchGeneratedAt": null
+            },
+            {
+              "feature": "eveningInit5RangePct",
+              "operator": ">=",
+              "threshold": 0.004764785962789291,
+              "description": "夕場開始から5本目までの値幅を始値で割った比率",
+              "unit": "%",
+              "availability": "AFTER_10M_5_BARS",
+              "formula": "(EH1-5 - EL1-5) / EO1",
+              "calculator": {
+                "kind": "RANGE_PCT",
+                "inputs": [
+                  {
+                    "id": "high",
+                    "label": "1～5本目の最高値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1-5",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low",
+                    "label": "1～5本目の最安値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1-5",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "open",
+                    "label": "1本目始値",
+                    "timeframe": "EVENING_10M",
+                    "targetBar": "1",
+                    "priceType": "OPEN",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              },
+              "value": null,
+              "source": "INPUT",
+              "sourceDateTime": null,
+              "batchGeneratedAt": null
             }
           ]
         },
         "exit": {
-          "scenarioName": "tp400_sl100",
-          "strategy": "FIXED_TP_SL",
-          "description": null,
-          "takeProfit": 400,
-          "stopLoss": 100,
+          "scenarioName": "recent_high_low_24",
+          "strategy": "RECENT_HIGH_LOW",
+          "description": "Entry前の指定本数から最高値と最安値を使用します。",
+          "takeProfit": 0,
+          "stopLoss": 0,
           "takeProfitAtrMultiplier": null,
           "stopLossAtrMultiplier": null,
-          "recentLookbackBars": null,
+          "recentLookbackBars": 24,
           "inputs": [
             {
-              "id": "entryPrice",
-              "label": "Entry価格（夕場6本目始値）",
-              "timeframe": "EVENING_10M",
-              "targetBar": "6",
-              "priceType": "OPEN",
+              "id": "recentHigh",
+              "label": "Entry前24本の最高値",
+              "timeframe": "10M",
+              "targetBar": "PRE_ENTRY_24",
+              "priceType": "HIGH",
               "value": null,
               "source": "INPUT",
               "sourceDateTime": null,
               "batchGeneratedAt": null,
-              "calculator": null
+              "calculator": {
+                "kind": "MAX",
+                "formula": "Entry前24本の高値の最大値",
+                "inputs": [
+                  {
+                    "id": "high1",
+                    "label": "Entry前24本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_24",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high2",
+                    "label": "Entry前23本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_23",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high3",
+                    "label": "Entry前22本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_22",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high4",
+                    "label": "Entry前21本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_21",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high5",
+                    "label": "Entry前20本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_20",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high6",
+                    "label": "Entry前19本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_19",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high7",
+                    "label": "Entry前18本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_18",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high8",
+                    "label": "Entry前17本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_17",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high9",
+                    "label": "Entry前16本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_16",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high10",
+                    "label": "Entry前15本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_15",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high11",
+                    "label": "Entry前14本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_14",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high12",
+                    "label": "Entry前13本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_13",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high13",
+                    "label": "Entry前12本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_12",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high14",
+                    "label": "Entry前11本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_11",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high15",
+                    "label": "Entry前10本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_10",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high16",
+                    "label": "Entry前9本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_9",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high17",
+                    "label": "Entry前8本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_8",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high18",
+                    "label": "Entry前7本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_7",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high19",
+                    "label": "Entry前6本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_6",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high20",
+                    "label": "Entry前5本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_5",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high21",
+                    "label": "Entry前4本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_4",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high22",
+                    "label": "Entry前3本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_3",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high23",
+                    "label": "Entry前2本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_2",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "high24",
+                    "label": "Entry前1本目 高値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_1",
+                    "priceType": "HIGH",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "recentLow",
+              "label": "Entry前24本の最安値",
+              "timeframe": "10M",
+              "targetBar": "PRE_ENTRY_24",
+              "priceType": "LOW",
+              "value": null,
+              "source": "INPUT",
+              "sourceDateTime": null,
+              "batchGeneratedAt": null,
+              "calculator": {
+                "kind": "MIN",
+                "formula": "Entry前24本の安値の最小値",
+                "inputs": [
+                  {
+                    "id": "low1",
+                    "label": "Entry前24本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_24",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low2",
+                    "label": "Entry前23本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_23",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low3",
+                    "label": "Entry前22本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_22",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low4",
+                    "label": "Entry前21本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_21",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low5",
+                    "label": "Entry前20本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_20",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low6",
+                    "label": "Entry前19本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_19",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low7",
+                    "label": "Entry前18本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_18",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low8",
+                    "label": "Entry前17本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_17",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low9",
+                    "label": "Entry前16本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_16",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low10",
+                    "label": "Entry前15本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_15",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low11",
+                    "label": "Entry前14本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_14",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low12",
+                    "label": "Entry前13本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_13",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low13",
+                    "label": "Entry前12本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_12",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low14",
+                    "label": "Entry前11本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_11",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low15",
+                    "label": "Entry前10本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_10",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low16",
+                    "label": "Entry前9本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_9",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low17",
+                    "label": "Entry前8本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_8",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low18",
+                    "label": "Entry前7本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_7",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low19",
+                    "label": "Entry前6本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_6",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low20",
+                    "label": "Entry前5本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_5",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low21",
+                    "label": "Entry前4本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_4",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low22",
+                    "label": "Entry前3本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_3",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low23",
+                    "label": "Entry前2本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_2",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  },
+                  {
+                    "id": "low24",
+                    "label": "Entry前1本目 安値",
+                    "timeframe": "10M",
+                    "targetBar": "PRE_ENTRY_1",
+                    "priceType": "LOW",
+                    "value": null,
+                    "source": "INPUT",
+                    "sourceDateTime": null,
+                    "batchGeneratedAt": null
+                  }
+                ]
+              }
             }
           ]
         },
         "yearlyValidation": [
           {
             "year": "2021",
-            "status": "PASS",
-            "tradeCount": 3,
-            "profitFactor": 1.5522388059701493,
-            "averagePnL": 61.666666666666664
+            "status": "NO_TRADE",
+            "tradeCount": 0,
+            "profitFactor": null,
+            "averagePnL": null
           },
           {
             "year": "2022",
             "status": "PASS",
-            "tradeCount": 22,
-            "profitFactor": 1.1512820512820512,
-            "averagePnL": 13.409090909090908
+            "tradeCount": 26,
+            "profitFactor": 1.1072164948453609,
+            "averagePnL": 10
           },
           {
             "year": "2023",
-            "status": "FAIL",
-            "tradeCount": 19,
-            "profitFactor": 0.8452722063037249,
-            "averagePnL": -14.210526315789474
+            "status": "PASS",
+            "tradeCount": 12,
+            "profitFactor": 2.3846153846153846,
+            "averagePnL": 90
           },
           {
             "year": "2024",
-            "status": "PASS",
-            "tradeCount": 35,
-            "profitFactor": 1.1541850220264318,
-            "averagePnL": 15
+            "status": "FAIL",
+            "tradeCount": 26,
+            "profitFactor": 0.9610849056603774,
+            "averagePnL": -6.346153846153846
           },
           {
             "year": "2025",
-            "status": "PASS",
-            "tradeCount": 34,
-            "profitFactor": 1.4424581005586592,
-            "averagePnL": 58.23529411764706
+            "status": "FAIL",
+            "tradeCount": 24,
+            "profitFactor": 0.8528174936921783,
+            "averagePnL": -36.458333333333336
           },
           {
             "year": "2026",
             "status": "PASS",
-            "tradeCount": 43,
-            "profitFactor": 1.8905817174515236,
-            "averagePnL": 224.30232558139534
+            "tradeCount": 51,
+            "profitFactor": 1.850828729281768,
+            "averagePnL": 166.07843137254903
           }
         ],
         "confirmationOptions": [
           {
-            "ruleId": "KDK-XA0651",
-            "rank": 19,
-            "conditionText": "init5Pct <= -0.004375 AND init3Pct <= -0.002191",
+            "ruleId": "KDK-XA0425",
+            "rank": 36,
+            "conditionText": "init3RangePct >= 0.006543 AND init5Move <= -160",
             "sampleGroup": "REFERENCE",
             "conditions": [
               {
-                "feature": "init5Pct",
-                "operator": "<=",
-                "threshold": -0.004375239687052164,
-                "description": "ザラ場開始から5本目までの価格変化率",
+                "feature": "init3RangePct",
+                "operator": ">=",
+                "threshold": 0.006543279117592073,
+                "description": "ザラ場開始から3本目までの値幅を始値で割った比率",
                 "unit": "%",
-                "availability": "AFTER_10M_5_BARS",
-                "formula": "(C5 - O1) / O1",
+                "availability": "AFTER_10M_3_BARS",
+                "formula": "(H1-3 - L1-3) / O1",
                 "calculator": {
-                  "kind": "PCT_CHANGE",
+                  "kind": "RANGE_PCT",
+                  "inputs": [
+                    {
+                      "id": "high",
+                      "label": "1～3本目の最高値",
+                      "timeframe": "DAY_10M",
+                      "targetBar": "1-3",
+                      "priceType": "HIGH",
+                      "value": null,
+                      "source": "INPUT",
+                      "sourceDateTime": null,
+                      "batchGeneratedAt": null
+                    },
+                    {
+                      "id": "low",
+                      "label": "1～3本目の最安値",
+                      "timeframe": "DAY_10M",
+                      "targetBar": "1-3",
+                      "priceType": "LOW",
+                      "value": null,
+                      "source": "INPUT",
+                      "sourceDateTime": null,
+                      "batchGeneratedAt": null
+                    },
+                    {
+                      "id": "open",
+                      "label": "1本目始値",
+                      "timeframe": "DAY_10M",
+                      "targetBar": "1",
+                      "priceType": "OPEN",
+                      "value": null,
+                      "source": "INPUT",
+                      "sourceDateTime": null,
+                      "batchGeneratedAt": null
+                    }
+                  ]
+                },
+                "value": null,
+                "source": "INPUT",
+                "sourceDateTime": null,
+                "batchGeneratedAt": null
+              },
+              {
+                "feature": "init5Move",
+                "operator": "<=",
+                "threshold": -160,
+                "description": "ザラ場開始から5本目までの値動き",
+                "unit": "円",
+                "availability": "AFTER_10M_5_BARS",
+                "formula": "C5 - O1",
+                "calculator": {
+                  "kind": "DIFFERENCE",
                   "inputs": [
                     {
                       "id": "close",
@@ -1245,115 +2185,67 @@
                 "source": "INPUT",
                 "sourceDateTime": null,
                 "batchGeneratedAt": null
-              },
-              {
-                "feature": "init3Pct",
-                "operator": "<=",
-                "threshold": -0.0021909094535956424,
-                "description": "ザラ場開始から3本目までの価格変化率",
-                "unit": "%",
-                "availability": "AFTER_10M_3_BARS",
-                "formula": "(C3 - O1) / O1",
-                "calculator": {
-                  "kind": "PCT_CHANGE",
-                  "inputs": [
-                    {
-                      "id": "close",
-                      "label": "3本目終値",
-                      "timeframe": "DAY_10M",
-                      "targetBar": "3",
-                      "priceType": "CLOSE",
-                      "value": null,
-                      "source": "INPUT",
-                      "sourceDateTime": null,
-                      "batchGeneratedAt": null
-                    },
-                    {
-                      "id": "open",
-                      "label": "1本目始値",
-                      "timeframe": "DAY_10M",
-                      "targetBar": "1",
-                      "priceType": "OPEN",
-                      "value": null,
-                      "source": "INPUT",
-                      "sourceDateTime": null,
-                      "batchGeneratedAt": null
-                    }
-                  ]
-                },
-                "value": null,
-                "source": "INPUT",
-                "sourceDateTime": null,
-                "batchGeneratedAt": null
               }
             ],
             "metrics": {
-              "profitFactor": 0.9636363636363636,
-              "winRate": 0.26666666666666666,
-              "averagePnL": -2.6666666666666665,
-              "tradeCount": 30
+              "profitFactor": 1.2867513611615244,
+              "winRate": 0.5,
+              "averagePnL": 35.90909090909091,
+              "tradeCount": 22
             },
             "baselineMetrics": {
-              "profitFactor": 0.9840354767184035,
-              "winRate": 0.26282051282051283,
-              "averagePnL": -1.1538461538461537,
-              "tradeCount": 156
+              "profitFactor": 1.387997930677703,
+              "winRate": 0.3014705882352941,
+              "averagePnL": 27.573529411764707,
+              "tradeCount": 136
             },
             "differences": {
-              "profitFactor": -0.0203991130820399,
-              "winRate": 0.0038461538461538325,
-              "averagePnL": -1.5128205128205128,
-              "tradeCount": -126
+              "profitFactor": -0.10124656951617861,
+              "winRate": 0.1985294117647059,
+              "averagePnL": 8.3355614973262,
+              "tradeCount": -114
             },
-            "confirmationRate": 0.19230769230769232,
+            "confirmationRate": 0.16176470588235295,
             "yearlyValidation": [
               {
-                "year": "2021",
-                "status": "PASS",
-                "tradeCount": 1,
-                "profitFactor": null,
-                "winRate": 1,
-                "averagePnL": 215
-              },
-              {
                 "year": "2022",
-                "status": "FAIL",
+                "status": "PASS",
                 "tradeCount": 3,
-                "profitFactor": 0.5,
-                "winRate": 0.3333333333333333,
-                "averagePnL": -33.333333333333336
+                "profitFactor": 7.222222222222222,
+                "winRate": 0.6666666666666666,
+                "averagePnL": 93.33333333333333
               },
               {
                 "year": "2023",
-                "status": "FAIL",
-                "tradeCount": 2,
-                "profitFactor": 0.8,
-                "winRate": 0.5,
-                "averagePnL": -10
+                "status": "NO_TRADE",
+                "tradeCount": 0,
+                "profitFactor": null,
+                "winRate": 0,
+                "averagePnL": 0
               },
               {
                 "year": "2024",
                 "status": "PASS",
-                "tradeCount": 7,
-                "profitFactor": 1.05,
-                "winRate": 0.2857142857142857,
-                "averagePnL": 3.5714285714285716
+                "tradeCount": 3,
+                "profitFactor": null,
+                "winRate": 1,
+                "averagePnL": 345
               },
               {
                 "year": "2025",
                 "status": "FAIL",
-                "tradeCount": 5,
-                "profitFactor": 1,
-                "winRate": 0.2,
-                "averagePnL": 0
+                "tradeCount": 3,
+                "profitFactor": 0,
+                "winRate": 0,
+                "averagePnL": -413.3333333333333
               },
               {
                 "year": "2026",
-                "status": "FAIL",
-                "tradeCount": 12,
-                "profitFactor": 0.8,
-                "winRate": 0.16666666666666666,
-                "averagePnL": -16.666666666666668
+                "status": "PASS",
+                "tradeCount": 13,
+                "profitFactor": 1.4863945578231292,
+                "winRate": 0.46153846153846156,
+                "averagePnL": 55
               }
             ]
           }
