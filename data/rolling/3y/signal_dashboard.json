@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T22:09:56.186Z",
+  "generatedAt": "2026-12-10T23:29:22.455Z",
   "inputContext": {
     "activeSession": "DAY",
     "sessions": {
       "DAY": {
-        "tradeDate": "2026-12-10",
+        "tradeDate": "2026-12-11",
         "automatic": true
       },
       "EVENING": {
@@ -16,10 +16,10 @@
   },
   "analysis": {
     "kind": "CONDITION",
-    "requestedStartDate": "2023-12-10",
-    "requestedEndDate": "2026-12-09",
+    "requestedStartDate": "2023-12-11",
+    "requestedEndDate": "2026-12-10",
     "actualStartDate": "2023-12-11",
-    "actualEndDate": "2026-12-09"
+    "actualEndDate": "2026-12-10"
   },
   "signals": [
     {
@@ -45,7 +45,7 @@
             {
               "feature": "atr14",
               "operator": "<=",
-              "threshold": 585.0535714285714,
+              "threshold": 585.2142857142857,
               "description": "直近14日の日足True Range平均。現在日の情報は含めず、前日までの日足から算出",
               "unit": "円",
               "availability": "BEFORE_ZARA_OPEN",
@@ -55,17 +55,6 @@
                 "inputs": [
                   {
                     "id": "tr1",
-                    "label": "2026-11-19 True Range（高値 59735 / 安値 58280 / 前日終値 59250 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-19",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1455,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-19",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
-                  },
-                  {
-                    "id": "tr2",
                     "label": "2026-11-20 True Range（高値 60260 / 安値 56420 / 前日終値 59735 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-20",
@@ -73,10 +62,10 @@
                     "value": 3840,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-20",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr3",
+                    "id": "tr2",
                     "label": "2026-11-24 True Range（高値 59320 / 安値 54390 / 前日終値 56420 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-24",
@@ -84,10 +73,10 @@
                     "value": 4930,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-24",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr4",
+                    "id": "tr3",
                     "label": "2026-11-25 True Range（高値 58820 / 安値 56510 / 前日終値 58975 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-25",
@@ -95,10 +84,10 @@
                     "value": 2465,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-25",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr5",
+                    "id": "tr4",
                     "label": "2026-11-26 True Range（高値 58300 / 安値 55425 / 前日終値 57050 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-26",
@@ -106,10 +95,10 @@
                     "value": 2875,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-26",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr6",
+                    "id": "tr5",
                     "label": "2026-11-27 True Range（高値 58855 / 安値 57440 / 前日終値 57355 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-27",
@@ -117,10 +106,10 @@
                     "value": 1500,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-27",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr7",
+                    "id": "tr6",
                     "label": "2026-11-30 True Range（高値 60225 / 安値 58040 / 前日終値 58810 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-30",
@@ -128,10 +117,10 @@
                     "value": 2185,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-30",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr8",
+                    "id": "tr7",
                     "label": "2026-12-01 True Range（高値 60690 / 安値 59660 / 前日終値 60225 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-01",
@@ -139,10 +128,10 @@
                     "value": 1030,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-01",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr9",
+                    "id": "tr8",
                     "label": "2026-12-02 True Range（高値 61795 / 安値 60465 / 前日終値 60365 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-02",
@@ -150,10 +139,10 @@
                     "value": 1430,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-02",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr10",
+                    "id": "tr9",
                     "label": "2026-12-03 True Range（高値 61795 / 安値 60585 / 前日終値 60745 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-03",
@@ -161,10 +150,10 @@
                     "value": 1210,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-03",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr11",
+                    "id": "tr10",
                     "label": "2026-12-04 True Range（高値 62170 / 安値 59770 / 前日終値 61740 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-04",
@@ -172,10 +161,10 @@
                     "value": 2400,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-04",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr12",
+                    "id": "tr11",
                     "label": "2026-12-07 True Range（高値 60855 / 安値 59335 / 前日終値 60250 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-07",
@@ -183,10 +172,10 @@
                     "value": 1520,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-07",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr13",
+                    "id": "tr12",
                     "label": "2026-12-08 True Range（高値 60035 / 安値 58565 / 前日終値 59560 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-08",
@@ -194,10 +183,10 @@
                     "value": 1470,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-08",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr14",
+                    "id": "tr13",
                     "label": "2026-12-09 True Range（高値 59950 / 安値 59090 / 前日終値 59940 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-09",
@@ -205,14 +194,25 @@
                     "value": 860,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-09",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
+                  },
+                  {
+                    "id": "tr14",
+                    "label": "2026-12-10 True Range（高値 60550 / 安値 59215 / 前日終値 59280 の最大変動幅）",
+                    "timeframe": "DAILY",
+                    "targetBar": "2026-12-10",
+                    "priceType": "TRUE_RANGE",
+                    "value": 1335,
+                    "source": "AUTO",
+                    "sourceDateTime": "2026-12-10",
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   }
                 ]
               },
-              "value": 2083.5714285714284,
+              "value": 2075,
               "source": "AUTO",
-              "sourceDateTime": "2026-12-09",
-              "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+              "sourceDateTime": "2026-12-10",
+              "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
             }
           ]
         },
@@ -244,27 +244,16 @@
               "timeframe": "PREVIOUS_DAILY",
               "targetBar": "14",
               "priceType": "ATR14",
-              "value": 2083.5714285714284,
+              "value": 2075,
               "source": "AUTO",
-              "sourceDateTime": "2026-12-09",
-              "batchGeneratedAt": "2026-12-09T22:09:56.186Z",
+              "sourceDateTime": "2026-12-10",
+              "batchGeneratedAt": "2026-12-10T23:29:22.455Z",
               "calculator": {
                 "kind": "AVERAGE",
                 "formula": "直近14営業日の値動き幅合計 / 14",
                 "inputs": [
                   {
                     "id": "tr1",
-                    "label": "2026-11-19 True Range（高値 59735 / 安値 58280 / 前日終値 59250 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-19",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1455,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-19",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
-                  },
-                  {
-                    "id": "tr2",
                     "label": "2026-11-20 True Range（高値 60260 / 安値 56420 / 前日終値 59735 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-20",
@@ -272,10 +261,10 @@
                     "value": 3840,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-20",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr3",
+                    "id": "tr2",
                     "label": "2026-11-24 True Range（高値 59320 / 安値 54390 / 前日終値 56420 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-24",
@@ -283,10 +272,10 @@
                     "value": 4930,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-24",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr4",
+                    "id": "tr3",
                     "label": "2026-11-25 True Range（高値 58820 / 安値 56510 / 前日終値 58975 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-25",
@@ -294,10 +283,10 @@
                     "value": 2465,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-25",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr5",
+                    "id": "tr4",
                     "label": "2026-11-26 True Range（高値 58300 / 安値 55425 / 前日終値 57050 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-26",
@@ -305,10 +294,10 @@
                     "value": 2875,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-26",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr6",
+                    "id": "tr5",
                     "label": "2026-11-27 True Range（高値 58855 / 安値 57440 / 前日終値 57355 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-27",
@@ -316,10 +305,10 @@
                     "value": 1500,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-27",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr7",
+                    "id": "tr6",
                     "label": "2026-11-30 True Range（高値 60225 / 安値 58040 / 前日終値 58810 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-30",
@@ -327,10 +316,10 @@
                     "value": 2185,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-30",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr8",
+                    "id": "tr7",
                     "label": "2026-12-01 True Range（高値 60690 / 安値 59660 / 前日終値 60225 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-01",
@@ -338,10 +327,10 @@
                     "value": 1030,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-01",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr9",
+                    "id": "tr8",
                     "label": "2026-12-02 True Range（高値 61795 / 安値 60465 / 前日終値 60365 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-02",
@@ -349,10 +338,10 @@
                     "value": 1430,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-02",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr10",
+                    "id": "tr9",
                     "label": "2026-12-03 True Range（高値 61795 / 安値 60585 / 前日終値 60745 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-03",
@@ -360,10 +349,10 @@
                     "value": 1210,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-03",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr11",
+                    "id": "tr10",
                     "label": "2026-12-04 True Range（高値 62170 / 安値 59770 / 前日終値 61740 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-04",
@@ -371,10 +360,10 @@
                     "value": 2400,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-04",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr12",
+                    "id": "tr11",
                     "label": "2026-12-07 True Range（高値 60855 / 安値 59335 / 前日終値 60250 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-07",
@@ -382,10 +371,10 @@
                     "value": 1520,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-07",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr13",
+                    "id": "tr12",
                     "label": "2026-12-08 True Range（高値 60035 / 安値 58565 / 前日終値 59560 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-08",
@@ -393,10 +382,10 @@
                     "value": 1470,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-08",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr14",
+                    "id": "tr13",
                     "label": "2026-12-09 True Range（高値 59950 / 安値 59090 / 前日終値 59940 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-09",
@@ -404,7 +393,18 @@
                     "value": 860,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-09",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
+                  },
+                  {
+                    "id": "tr14",
+                    "label": "2026-12-10 True Range（高値 60550 / 安値 59215 / 前日終値 59280 の最大変動幅）",
+                    "timeframe": "DAILY",
+                    "targetBar": "2026-12-10",
+                    "priceType": "TRUE_RANGE",
+                    "value": 1335,
+                    "source": "AUTO",
+                    "sourceDateTime": "2026-12-10",
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   }
                 ]
               }
@@ -451,7 +451,7 @@
       "rule": {
         "ruleId": "KDK-C0080",
         "directionRank": 1,
-        "conditionText": "init5Pct >= 0.004936",
+        "conditionText": "init5Pct >= 0.004933",
         "metrics": {
           "profitFactor": 1.5367965367965368,
           "winRate": 0.5344827586206896,
@@ -466,7 +466,7 @@
             {
               "feature": "init5Pct",
               "operator": ">=",
-              "threshold": 0.004936155040565035,
+              "threshold": 0.004932534679577758,
               "description": "ザラ場開始から5本目までの価格変化率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -533,27 +533,16 @@
               "timeframe": "PREVIOUS_DAILY",
               "targetBar": "14",
               "priceType": "ATR14",
-              "value": 2083.5714285714284,
+              "value": 2075,
               "source": "AUTO",
-              "sourceDateTime": "2026-12-09",
-              "batchGeneratedAt": "2026-12-09T22:09:56.186Z",
+              "sourceDateTime": "2026-12-10",
+              "batchGeneratedAt": "2026-12-10T23:29:22.455Z",
               "calculator": {
                 "kind": "AVERAGE",
                 "formula": "直近14営業日の値動き幅合計 / 14",
                 "inputs": [
                   {
                     "id": "tr1",
-                    "label": "2026-11-19 True Range（高値 59735 / 安値 58280 / 前日終値 59250 の最大変動幅）",
-                    "timeframe": "DAILY",
-                    "targetBar": "2026-11-19",
-                    "priceType": "TRUE_RANGE",
-                    "value": 1455,
-                    "source": "AUTO",
-                    "sourceDateTime": "2026-11-19",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
-                  },
-                  {
-                    "id": "tr2",
                     "label": "2026-11-20 True Range（高値 60260 / 安値 56420 / 前日終値 59735 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-20",
@@ -561,10 +550,10 @@
                     "value": 3840,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-20",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr3",
+                    "id": "tr2",
                     "label": "2026-11-24 True Range（高値 59320 / 安値 54390 / 前日終値 56420 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-24",
@@ -572,10 +561,10 @@
                     "value": 4930,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-24",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr4",
+                    "id": "tr3",
                     "label": "2026-11-25 True Range（高値 58820 / 安値 56510 / 前日終値 58975 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-25",
@@ -583,10 +572,10 @@
                     "value": 2465,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-25",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr5",
+                    "id": "tr4",
                     "label": "2026-11-26 True Range（高値 58300 / 安値 55425 / 前日終値 57050 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-26",
@@ -594,10 +583,10 @@
                     "value": 2875,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-26",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr6",
+                    "id": "tr5",
                     "label": "2026-11-27 True Range（高値 58855 / 安値 57440 / 前日終値 57355 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-27",
@@ -605,10 +594,10 @@
                     "value": 1500,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-27",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr7",
+                    "id": "tr6",
                     "label": "2026-11-30 True Range（高値 60225 / 安値 58040 / 前日終値 58810 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-11-30",
@@ -616,10 +605,10 @@
                     "value": 2185,
                     "source": "AUTO",
                     "sourceDateTime": "2026-11-30",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr8",
+                    "id": "tr7",
                     "label": "2026-12-01 True Range（高値 60690 / 安値 59660 / 前日終値 60225 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-01",
@@ -627,10 +616,10 @@
                     "value": 1030,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-01",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr9",
+                    "id": "tr8",
                     "label": "2026-12-02 True Range（高値 61795 / 安値 60465 / 前日終値 60365 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-02",
@@ -638,10 +627,10 @@
                     "value": 1430,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-02",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr10",
+                    "id": "tr9",
                     "label": "2026-12-03 True Range（高値 61795 / 安値 60585 / 前日終値 60745 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-03",
@@ -649,10 +638,10 @@
                     "value": 1210,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-03",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr11",
+                    "id": "tr10",
                     "label": "2026-12-04 True Range（高値 62170 / 安値 59770 / 前日終値 61740 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-04",
@@ -660,10 +649,10 @@
                     "value": 2400,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-04",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr12",
+                    "id": "tr11",
                     "label": "2026-12-07 True Range（高値 60855 / 安値 59335 / 前日終値 60250 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-07",
@@ -671,10 +660,10 @@
                     "value": 1520,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-07",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr13",
+                    "id": "tr12",
                     "label": "2026-12-08 True Range（高値 60035 / 安値 58565 / 前日終値 59560 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-08",
@@ -682,10 +671,10 @@
                     "value": 1470,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-08",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   },
                   {
-                    "id": "tr14",
+                    "id": "tr13",
                     "label": "2026-12-09 True Range（高値 59950 / 安値 59090 / 前日終値 59940 の最大変動幅）",
                     "timeframe": "DAILY",
                     "targetBar": "2026-12-09",
@@ -693,7 +682,18 @@
                     "value": 860,
                     "source": "AUTO",
                     "sourceDateTime": "2026-12-09",
-                    "batchGeneratedAt": "2026-12-09T22:09:56.186Z"
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
+                  },
+                  {
+                    "id": "tr14",
+                    "label": "2026-12-10 True Range（高値 60550 / 安値 59215 / 前日終値 59280 の最大変動幅）",
+                    "timeframe": "DAILY",
+                    "targetBar": "2026-12-10",
+                    "priceType": "TRUE_RANGE",
+                    "value": 1335,
+                    "source": "AUTO",
+                    "sourceDateTime": "2026-12-10",
+                    "batchGeneratedAt": "2026-12-10T23:29:22.455Z"
                   }
                 ]
               }
@@ -754,12 +754,12 @@
       "rule": {
         "ruleId": "KDK-E0269",
         "directionRank": 1,
-        "conditionText": "eveningInit5RangePct >= 0.006232 AND eveningInit5Range >= 256",
+        "conditionText": "eveningInit5RangePct >= 0.006229 AND eveningInit5Range >= 255",
         "metrics": {
-          "profitFactor": 1.4415698697641675,
-          "winRate": 0.5963302752293578,
-          "averagePnL": 115.09174311926606,
-          "tradeCount": 109
+          "profitFactor": 1.4468980021030495,
+          "winRate": 0.5945945945945946,
+          "averagePnL": 114.86486486486487,
+          "tradeCount": 111
         },
         "entry": {
           "judgmentTime": "夕場5本目確定後",
@@ -769,7 +769,7 @@
             {
               "feature": "eveningInit5RangePct",
               "operator": ">=",
-              "threshold": 0.006231581313847553,
+              "threshold": 0.006229318225895324,
               "description": "夕場開始から5本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -820,7 +820,7 @@
             {
               "feature": "eveningInit5Range",
               "operator": ">=",
-              "threshold": 256.25,
+              "threshold": 255,
               "description": "夕場開始から5本目までの高値と安値の差",
               "unit": "円",
               "availability": "AFTER_10M_5_BARS",
@@ -1444,9 +1444,9 @@
           {
             "year": "2024",
             "status": "PASS",
-            "tradeCount": 24,
-            "profitFactor": 1.8214285714285714,
-            "averagePnL": 100.625
+            "tradeCount": 26,
+            "profitFactor": 1.8562091503267975,
+            "averagePnL": 100.76923076923077
           },
           {
             "year": "2025",
@@ -1471,9 +1471,9 @@
       "direction": "SHORT",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-X0002",
+        "ruleId": "KDK-X0004",
         "directionRank": 1,
-        "conditionText": "init5RangePct >= 0.012134",
+        "conditionText": "init5RangePct >= 0.012130",
         "metrics": {
           "profitFactor": 1.6938349007314524,
           "winRate": 0.5344827586206896,
@@ -1488,7 +1488,7 @@
             {
               "feature": "init5RangePct",
               "operator": ">=",
-              "threshold": 0.012134330243453794,
+              "threshold": 0.012129553983523925,
               "description": "ザラ場開始から5本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -1614,12 +1614,12 @@
       "rule": {
         "ruleId": "KDK-E0269",
         "directionRank": 1,
-        "conditionText": "eveningInit5RangePct >= 0.006232 AND eveningInit5Range >= 256",
+        "conditionText": "eveningInit5RangePct >= 0.006229 AND eveningInit5Range >= 255",
         "metrics": {
-          "profitFactor": 1.4415698697641675,
-          "winRate": 0.5963302752293578,
-          "averagePnL": 115.09174311926606,
-          "tradeCount": 109
+          "profitFactor": 1.4468980021030495,
+          "winRate": 0.5945945945945946,
+          "averagePnL": 114.86486486486487,
+          "tradeCount": 111
         },
         "entry": {
           "judgmentTime": "夕場5本目確定後",
@@ -1629,7 +1629,7 @@
             {
               "feature": "eveningInit5RangePct",
               "operator": ">=",
-              "threshold": 0.006231581313847553,
+              "threshold": 0.006229318225895324,
               "description": "夕場開始から5本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_5_BARS",
@@ -1680,7 +1680,7 @@
             {
               "feature": "eveningInit5Range",
               "operator": ">=",
-              "threshold": 256.25,
+              "threshold": 255,
               "description": "夕場開始から5本目までの高値と安値の差",
               "unit": "円",
               "availability": "AFTER_10M_5_BARS",
@@ -2304,9 +2304,9 @@
           {
             "year": "2024",
             "status": "PASS",
-            "tradeCount": 24,
-            "profitFactor": 1.8214285714285714,
-            "averagePnL": 100.625
+            "tradeCount": 26,
+            "profitFactor": 1.8562091503267975,
+            "averagePnL": 100.76923076923077
           },
           {
             "year": "2025",
@@ -2326,14 +2326,14 @@
         "confirmationOptions": [
           {
             "ruleId": "KDK-XA0041",
-            "rank": 18,
+            "rank": 14,
             "conditionText": "init5Move <= -220",
             "sampleGroup": "REFERENCE",
             "conditions": [
               {
                 "feature": "init5Move",
                 "operator": "<=",
-                "threshold": -219.75,
+                "threshold": -220,
                 "description": "ザラ場開始から5本目までの値動き",
                 "unit": "円",
                 "availability": "AFTER_10M_5_BARS",
@@ -2378,18 +2378,18 @@
               "tradeCount": 30
             },
             "baselineMetrics": {
-              "profitFactor": 1.1680452764475402,
-              "winRate": 0.5045871559633027,
-              "averagePnL": 17.706422018348626,
-              "tradeCount": 109
+              "profitFactor": 1.1654395842355998,
+              "winRate": 0.5045045045045045,
+              "averagePnL": 17.207207207207208,
+              "tradeCount": 111
             },
             "differences": {
-              "profitFactor": 0.24698740329102198,
-              "winRate": 0.12874617737003058,
-              "averagePnL": 24.62691131498471,
-              "tradeCount": -79
+              "profitFactor": 0.24959309550296238,
+              "winRate": 0.12882882882882885,
+              "averagePnL": 25.126126126126128,
+              "tradeCount": -81
             },
-            "confirmationRate": 0.27522935779816515,
+            "confirmationRate": 0.2702702702702703,
             "yearlyValidation": [
               {
                 "year": "2024",

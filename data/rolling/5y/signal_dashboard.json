@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T22:09:45.987Z",
+  "generatedAt": "2026-12-10T23:29:14.594Z",
   "inputContext": {
     "activeSession": "DAY",
     "sessions": {
       "DAY": {
-        "tradeDate": "2026-12-10",
+        "tradeDate": "2026-12-11",
         "automatic": true
       },
       "EVENING": {
@@ -16,10 +16,10 @@
   },
   "analysis": {
     "kind": "CONDITION",
-    "requestedStartDate": "2021-12-10",
-    "requestedEndDate": "2026-12-09",
-    "actualStartDate": "2021-12-10",
-    "actualEndDate": "2026-12-09"
+    "requestedStartDate": "2021-12-11",
+    "requestedEndDate": "2026-12-10",
+    "actualStartDate": "2021-12-13",
+    "actualEndDate": "2026-12-10"
   },
   "signals": [
     {
@@ -28,7 +28,7 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-C0003",
+        "ruleId": "KDK-C0011",
         "directionRank": 1,
         "conditionText": "bar1BodyRatio <= 0.250000",
         "metrics": {
@@ -182,7 +182,7 @@
       "direction": "SHORT",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-C0958",
+        "ruleId": "KDK-C1230",
         "directionRank": 1,
         "conditionText": "init5RangePct >= 0.008626 AND init5Move >= 105",
         "metrics": {
@@ -303,24 +303,24 @@
               "id": "prevHigh",
               "label": "前日高値",
               "timeframe": "PREVIOUS_DAY",
-              "targetBar": "2026-12-09",
+              "targetBar": "2026-12-10",
               "priceType": "HIGH",
-              "value": 59950,
+              "value": 60550,
               "source": "AUTO",
-              "sourceDateTime": "2026-12-09",
-              "batchGeneratedAt": "2026-12-09T22:09:45.987Z",
+              "sourceDateTime": "2026-12-10",
+              "batchGeneratedAt": "2026-12-10T23:29:14.594Z",
               "calculator": null
             },
             {
               "id": "prevLow",
               "label": "前日安値",
               "timeframe": "PREVIOUS_DAY",
-              "targetBar": "2026-12-09",
+              "targetBar": "2026-12-10",
               "priceType": "LOW",
-              "value": 59090,
+              "value": 59215,
               "source": "AUTO",
-              "sourceDateTime": "2026-12-09",
-              "batchGeneratedAt": "2026-12-09T22:09:45.987Z",
+              "sourceDateTime": "2026-12-10",
+              "batchGeneratedAt": "2026-12-10T23:29:14.594Z",
               "calculator": null
             }
           ]
@@ -391,7 +391,7 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-E0563",
+        "ruleId": "KDK-E0195",
         "directionRank": 1,
         "conditionText": "eveningInit5RangePct >= 0.004766 AND eveningInit5Pct <= -0.001448",
         "metrics": {
@@ -1124,14 +1124,14 @@
       "direction": "SHORT",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-X0027",
+        "ruleId": "KDK-X0022",
         "directionRank": 1,
-        "conditionText": "init3RangePct >= 0.006553 AND init5RangePct >= 0.010639",
+        "conditionText": "init3RangePct >= 0.006558 AND init5RangePct >= 0.010639",
         "metrics": {
-          "profitFactor": 1.5043803143519712,
-          "winRate": 0.49390243902439024,
-          "averagePnL": 119.35975609756098,
-          "tradeCount": 164
+          "profitFactor": 1.5108034674602149,
+          "winRate": 0.49693251533742333,
+          "averagePnL": 121.1042944785276,
+          "tradeCount": 163
         },
         "entry": {
           "judgmentTime": "夕場開始前",
@@ -1141,7 +1141,7 @@
             {
               "feature": "init3RangePct",
               "operator": ">=",
-              "threshold": 0.006553262688232014,
+              "threshold": 0.0065581184984170055,
               "description": "ザラ場開始から3本目までの値幅を始値で割った比率",
               "unit": "%",
               "availability": "AFTER_10M_3_BARS",
@@ -1310,9 +1310,9 @@
           {
             "year": "2025",
             "status": "PASS",
-            "tradeCount": 30,
-            "profitFactor": 1.0378973105134475,
-            "averagePnL": 10.333333333333334
+            "tradeCount": 29,
+            "profitFactor": 1.0592638802245788,
+            "averagePnL": 16.379310344827587
           },
           {
             "year": "2026",
@@ -1330,7 +1330,7 @@
       "direction": "LONG",
       "status": "READY",
       "rule": {
-        "ruleId": "KDK-E0563",
+        "ruleId": "KDK-E0195",
         "directionRank": 1,
         "conditionText": "eveningInit5RangePct >= 0.004766 AND eveningInit5Pct <= -0.001448",
         "metrics": {
@@ -2057,15 +2057,15 @@
         ],
         "confirmationOptions": [
           {
-            "ruleId": "KDK-XA0225",
-            "rank": 35,
-            "conditionText": "init3RangePct >= 0.006553 AND init5Move <= -160",
+            "ruleId": "KDK-XA0217",
+            "rank": 34,
+            "conditionText": "init3RangePct >= 0.006558 AND init5Move <= -160",
             "sampleGroup": "REFERENCE",
             "conditions": [
               {
                 "feature": "init3RangePct",
                 "operator": ">=",
-                "threshold": 0.006553262688232014,
+                "threshold": 0.0065581184984170055,
                 "description": "ザラ場開始から3本目までの値幅を始値で割った比率",
                 "unit": "%",
                 "availability": "AFTER_10M_3_BARS",
